@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Language stats: the audit app is built from app_template.html by build_app.py
+faithfulness_audit_app.html linguist-generated
